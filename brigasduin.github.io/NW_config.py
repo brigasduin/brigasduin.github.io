@@ -1,6 +1,6 @@
 import requests 
 from datetime import datetime, timedelta
-API_KEY = 'YG8YyGx0f84AY2Irh8rB9EdXRIppvMunPL5H5rEr1-E'  #your api here
+API_KEY = #your api here
 URL = 'https://newsapi.org/v2/everything'
 
 def buscar_noticias():
